@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://i.ibb.co/8LySpxwG/1f03d20a7295be6a4a8c4fd649d26cb4-2.png" rel="icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <link href="https://luckyatoll.nekoweb.org/sanriowebring.css" rel="stylesheet" type="text/css" media="all"/>
+    <title>⋆. 𐙚˚࿔ L u n a b e l l e  𝜗𝜚˚⋆</title>
+    <style>
+       
+ html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  background-image: url('https://i.ibb.co/LXf97Nv7/12f6b7d2105b9ac51d120fec02687b73-1.png');
+  
+  background-size: 200px;
+  color: #7a5a61;
+  font-family: hearts, 'Poppins', sans-serif;
+  font-size: 14px;
+  padding: 80px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   overflow-x: hidden;
+   background-color: #fff;
+}
+
+mark {
+    background-color: #ffeef2;  
+    color: #7d525b;             
+    padding: 0 2px;
+    border-radius: 3px;
+}
+
+::selection {
+  background: #edd8e2;
+  color: #7d525b;
+}
+
+::-moz-selection {
+  background: #edd8e2;
+  color: #7d525b;
+}
+.music-player{
+  text-align:center;
+  font-size:11px;
+  color:#a6858c;
+}
+
+.album-wrap{
+  position:relative;
+  width:100%;
+  max-width:140px;
+  margin:8px auto;
+}
+
+.music-player .album-art{
+  width:100%;
+  display:block;
+  border-radius:10px;
+  border:0px solid #f0dbe1;
+}
+
+.overlay-bar{
+  position:absolute;
+  top:50%;
+  left:60%;
+  transform:translate(-50%, -50%);
+  width:50%;
+  z-index:2;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  outline: none;
+}
+.overlay-bar::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #f3cfd8;
+  border-radius: 999px;
+}
+
+.overlay-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #ffffff;
+  border: 2px solid #d88aa1;
+  border-radius: 30%;
+  margin-top: -4px;
+  cursor: pointer;
+}
+.bottom-controls{
+  position:absolute;
+  left:50%;
+  bottom:3px;
+  transform:translateX(-50%);
+  display:flex;
+  gap:8px;
+  z-index:2;
+}
+
+.bottom-controls button{
+  background:none;
+  border:none;
+  border-radius:50%;
+  width:18px;
+  height:18px;
+  cursor:pointer;
+  color: #7d525b;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.music-player .track-info{
+  margin:6px 0 8px;
+  line-height:1.3;
+}
+
+.music-player .track-title{
+  font-weight:bold;
+  color:#7d525b;
+}
+
+.music-player .track-artist{
+  color:#b89aa0;
+  font-size:10px;
+}
+
+#container {
+    width: 750px;
+    background-color: #f9f3f6;
+    border: 20px solid #fff;
+    border-image: url('https://i.ibb.co/4RjhyDrt/845a1b88f45093126c643cc449063282-3.png')33 fill round;
+   
+   
+    
+    border-radius: 12px;
+     padding: 10px;
+   
+    background-size: 160px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-clip: padding-box;
+   
+}
+
+
+#container-border2 {
+   background-color: #fff;
+  padding: 0px;
+  border: 20px solid;
+  border-image: url('https://i.ibb.co/MkVvY3XF/tumblr-d3ee559631a7e27a10e94584dc8b86a5-cdb680ad-400-2.png')  40 fill round ;
+  border-radius: 30px;
+  
+  box-sizing: content-box;
+  
+  background-clip: padding-box;
+}
+#container-border1 {
+   background-color: #fff;
+  padding: 0px;
+  border: 20px solid;
+  border-image: url('https://i.ibb.co/7dQ5p0W7/site-lace-alt-2.png')  15 fill round ;
+  border-radius: 30px;
+  
+  box-sizing: content-box;
+  
+  background-clip: padding-box;
+}
+
+#container-border {
+  background-color: #fff;
+  padding: 6px;
+  border: 20px solid;
+  border-image: url('https://i.ibb.co/gLdJVRhD/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3-10.png')  30 fill round ;
+  border-radius: 30px;
+  
+  box-sizing: content-box;
+  
+  background-clip: padding-box;
+}
+
+ @font-face { font-family: "dreams"; src: url('https://external-media.spacehey.net/media/spNTnXsSlrxsjzTE3Bv-4zp1cJhM5qh6MBdFsLrlJFg8=/https://dl.dropbox.com/s/i9lg3nchwvgi6p3/dream.ttf'); }
+    @font-face { font-family: "hearts"; src: url('https://external-media.spacehey.net/media/sJrCLFSeXcB-xJaUqWewwoCObBzYsRwNb-Z0JbF_GxLY=/https://dl.dropbox.com/s/1479f8x52y3z5u4/rainyhearts.ttf'); }
+    @font-face { font-family: "heartache"; src: url('https://external-media.spacehey.net/media/s6tuJlWZJcgR3R4jKVLQn87tqdcuXOzkH6clb_A4dWbc=/https://dl.dropbox.com/s/v2sscag4tnjgr2c/Helloheartache-ggyP.otf'); }
+     @font-face { font-family: monster;
+src: url(https://external-media.spacehey.net/media/sdMJAie3cO2Dhu2DrIw3Gprl7XBBUTtzUPeqX57Zrt2g=/https://dl.dropbox.com/s/130c77g5yd5z1do/MonsterFriendFore.otf); }
+        /* --- Header Styles --- */
+        header {
+            text-align: center;
+            
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 26px;
+            color: #d8a8b6;
+            margin: 0 0 5px 0;
+            text-shadow: 1px 1px 0px #fff;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            font-size: 12px;
+            color: #b89aa0;
+            margin: 0;
+        }
+
+        /* --- Main Content Layout Split --- */
+        #main-layout {
+            display: flex;
+            gap: 20px;
+        }
+
+       
+        sidebar {
+            width: 180px;
+            flex-shrink: 0;
+        }
+
+        .box-title {
+           background-color: #fff;
+           color: #b68f97;
+            font-weight: bold;
+            text-align: center;
+            padding: 5px;
+            font-size: 12px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+            border: 1px solid #f0e6f7;
+        }
+
+     .side-box {
+   border: none;
+    outline: 8px solid transparent;
+    outline-offset: 6px;
+   border-image-source: url('https://i.ibb.co/RTh2wbyh/tumblr-59e213511e5917a665d67b8450252ba9-1223cee5-5-2-1.png');
+  border-image-slice: 29;
+  border-image-repeat: round;
+  border-image-width: 20px;
+  background-color: #fff;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+
+
+        ul.nav-links {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        ul.nav-links li {
+            margin-bottom: 6px;
+        }
+
+        ul.nav-links a {
+            color: #b77f90;
+            text-decoration: none;
+            display: block;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        ul.nav-links a:hover {
+            background-color: #fdecef;
+    color: #8b666d;
+            padding-left: 8px;
+            transition: all 0.2s ease;
+        }
+
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/tiny-hand-pink-bow-tie-2cef9955-32.webp') 36 32, auto !important;
+}
+       
+   #content-area {
+  background-image: url('');
+  background-size: 100px;
+  border: 18px solid transparent;
+  outline: 10px solid transparent;
+  outline-offset: 10px;
+  border-radius: 10px;
+  padding: 0px 0px 0px 0px;
+  min-height: 350px;
+  border-image-source: url('https://i.ibb.co/B2V1n8Nh/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  border-image-width: 18px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  background-clip: padding-box;
+  max-height: 570px;
+  width: 110%;
+}
+
+#content-area p {
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+        h2 {
+            color: #b98d98;
+            font-size: 18px;
+            margin-top: 0;
+            border-bottom: 0px solid #ffeef2;
+            padding-bottom: 5px;
+        }
+
+        
+       
+
+      
+        footer {
+    text-align: center;
+    font-size: 11px;
+    color: #b89aa0;
+    margin-top: auto;
+    padding-top: 0px;
+    border-top: 0px dashed #d8b9bf;
+    background-clip: padding-box;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 10;
+}
+
+
+        
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fff;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #f7edf1;
+            border-radius: 3px;
+        }
+        
+        header img {
+    width: 100%;       
+    max-width: 750px;  
+    height: 150px;    
+    object-fit: cover; 
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.bottom-repeat {
+  width: 100%;
+  height: 80px; 
+  background-image: url('https://64.media.tumblr.com/c3dbf61eb305f589861b3ff9648d2965/b3ad978fc306038a-d0/s2048x3072/ebb1e40c186f68a4438be22a7860a506b85e4221.pnj');
+  background-repeat: repeat-x;
+  background-position: bottom center;
+  background-size: auto 100%;
+  margin-top: 20px;
+  display: block;
+}
+
+#calendar {
+  width: 180px;
+  height: 180px;
+  border: 17px solid transparent;
+  border-image-source: url('https://i.ibb.co/B2V1n8Nh/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  border-image-width: 17px;
+  border-radius: 9px;
+  font-size: 10px;
+  background: white;
+  color: #7d525b;
+  padding: 0px 0px; 
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  background-clip: padding-box;
+  
+}
+
+
+#calendar table {
+  width: 100%;
+  height: 150px;
+  margin-left: 1px;
+  text-align: center;
+  
+}
+
+#calendar th {
+  background-color:  #ffeef2;
+  font-weight: normal;
+  padding: 2px 2px 2px 2px;
+}
+
+#calendar td {
+  padding: 3px 0;
+  border: 1px dashed #ffeef2;
+  cursor: default;
+}
+
+#calendar td.today {
+  background-color: transparent;
+  color: #ff6f91;
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+}
+
+#calendar td.today::before {
+  content: "♡";
+  color: #ebd5da;
+  font-size: 17px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#calendar td.today {
+  position: relative;
+  color: transparent;
+}
+
+.top-repeat {
+  width: 100%;
+  height: 50px;
+  position: fixed;
+  z-index: 9999;
+  right: 0;
+  top: 0;
+  background: url(https://i.ibb.co/qL8KXMvN/frillleft-1-1.png) repeat left top;
+}
+
+
+
+  
+ #left-float {
+  position: absolute;
+   margin-top: 190px;
+  margin-left: 90px;
+  width: 200px;
+  height: 200px;
+  background-image: url('https://i.ibb.co/v4n86jnY/18911a0fcb0e8ccbb1cbf857316c9900.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  align-content: center;
+  justify-content: center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+
+
+.logs-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  align-items: stretch;
+  margin-top: 10px;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+
+
+.currently-box,
+.logs-box {
+   width: 150px;
+  background: #fff;
+  padding: 8px;
+  border: none;
+  outline: 8px solid transparent;
+  outline-offset: 6px;
+  border-image-source: url('https://i.ibb.co/B2V1n8Nh/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  border-image-width: 8px;
+  box-sizing: border-box;
+  min-height: 130px
+  background-clip: padding-box;
+   overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  padding-right: 14px !important;
+  box-sizing: border-box;
+  
+}
+
+.logs-box .scroll-box {
+  width: 100%;
+  height: 78px;
+  margin: 0;
+}
+
+.extra-box {
+  width: 130px;
+  height: 200px;
+  padding: 3px;
+  border: 17px solid transparent;
+  border-image-source: url('https://i.ibb.co/B2V1n8Nh/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  
+  border-image-width: 17px;
+  box-sizing: border-box;
+  background: #fff;
+  background-clip: padding-box;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  z-index: 10;
+  align-content: center;
+  justify-content: center;
+}
+
+
+
+
+
+
+
+#time-frame {
+  width: 80px;
+  height: 35px;
+  background: url('https://i.ibb.co/ccsgSd62/tumblr-7e044d313c90839951697c548d13ee73-6b89e86c-1280.png') no-repeat center center;
+  background-size: 100% 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 50px;
+  margin-top: 0px;
+  box-sizing: border-box;
+  background-color: transparent;
+  background-clip: padding-box;
+}
+
+#current-time {
+  font-size: 10px;
+  color: #7d525b;
+  text-align: center;
+  padding: 0px;
+  margin-top: 6px;
+  background: transparent;
+}
+
+
+
+
+.info-box {
+  width: 180px;
+  background: #fff;
+  padding: 8px;
+  border: 16px solid transparent;
+  box-sizing: border-box;
+  border-image: url('https://i.ibb.co/whBG2Wmw/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3-9.png')33 fill round;
+  
+  border-image-repeat: round;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  box-sizing: border-box;
+  font-size: 10px;
+  color: #8c7075;
+  line-height: 1.6;
+  background-clip: padding-box;
+  
+  
+}
+ .scroll-box {
+            height: 90px;
+            border-image-source: url('https://i.ibb.co/Kp0P6B13/7db33564cf776d41a8cde89ae7bace11-2.png');
+            border: 1px solid #f0e6f7;
+            background-color: #fff;
+            padding: 10px;
+            overflow-y: scroll;
+            font-size: 14px;
+            color: #8c7075;
+            line-height: 1.5;
+            border-radius: 4px;
+            margin-top:none;
+             background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+        }
+        
+.bottom-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+  margin-bottom: -5px;
+  padding: 0;
+}
+
+.status-item{
+  padding: 4px 0;
+  border-bottom: 1px dashed #f0cfd8;
+}
+
+.status-item:last-child{
+  border-bottom: none;
+}
+
+#left-float {
+  position: absolute;
+  margin-top: 190px;
+  margin-left: -910px;
+  width: 200px;
+  z-index: 3;
+  text-align: center;
+  pointer-events: auto;
+}
+
+#left-float > img {
+  width: 100%;
+
+  height: auto;
+  display: block;
+  position: relative;
+  top: 100px;   
+  left: -10px;  
+}
+
+
+
+#linkme {
+  width: 140px;
+  height: 20px;
+  margin-top: 60px;
+  margin-left: 16px;
+  margin-right: auto;
+  display: block;
+  position: relative;
+  z-index: 5;
+  border: 1px dashed #BD9DA0;
+  background: rgba(255,255,255,0.7);
+  color: #7d525b;
+  font-size: 14px;
+  font-family: hearts;
+  text-align: center;
+  border-radius: 3px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+#linkme:focus,
+#linkme:active,
+#linkme:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+
+.link-me-btn {
+  display: block;
+  margin-top: -100px;
+  margin-left: -100px;
+  padding: 6px 12px;
+  background: #ffeef2;
+  color: #b77f90;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px dashed #d8a8b6;
+  font-size: 12px;
+}
+.button-image {
+  display: block;
+  position: absolute;
+  top: 130px;   
+  left: 55px;  
+  z-index: 5;
+}
+
+.button-image img {
+  width: 70px;   
+  height: auto;
+  display: block;
+}
+
+#copiedMsg {
+  display: none;
+  margin-top: 6px;
+  font-size: 10px;
+  color: #b77f90;
+  background: rgba(255,255,255,0.85);
+  border: 1px dashed #d8a8b6;
+  border-radius: 6px;
+  padding: 3px 6px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hero-header {
+    position: relative;
+    text-align: center;
+    border-bottom: 0px dashed #ffccd7;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    background-clip: padding-box;
+}
+
+
+
+.subtitle-wrap {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.subtitle-marquee {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scrollText 20s linear infinite;
+    font-style: italic;
+    font-size: 12px;
+    color: #b89aa0;
+}
+.subtitle-wrap {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    margin-top: 8px;
+    padding: 4px 0;
+    border: 8px solid transparent;
+    border-image-source: url('https://i.ibb.co/7JhsDvHP/845a1b88f45093126c643cc449063282.png');
+    border-image-slice: 30;
+    border-image-repeat: round;
+    border-image-width: 16px;
+    border-radius: 12px;
+    background: #fff;
+    box-sizing: border-box;
+    background-clip: padding-box;
+}
+
+@keyframes scrollText {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.lace-frame {
+    position: relative;
+    
+    padding: 0px;
+    border-radius: 16px;
+    border: 10px solid transparent;
+    border-image-source: url('https://i.ibb.co/CKjD0HSw/borderhearts.png');
+    border-image-slice: 33;
+    border-image-repeat: round;
+    border-image-width: 10px;
+    background: #fff;
+    box-sizing: border-box;
+    background-clip: padding-box;
+}
+
+.header-pic {
+  width: 100%;
+  max-width: 750px;
+  height: 150px;
+  object-fit: cover;
+  object-position: 100% 60%;
+  border-radius: 4px;
+  display: block;
+ }
+
+
+.header-logo {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    height: auto;
+    z-index: 2;
+    pointer-events: none;
+}
+
+
+
+  #quote-box {
+    height: 45px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+@media (max-width: 768px) {
+  html, body {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+  }
+
+  body {
+    padding-top: 20px;
+    align-items: center;
+  }
+
+  #container-border {
+    width: 750px;
+    max-width: none;
+    margin: 20px auto;
+    display: flex;
+  }
+#container-border1,
+#container-border2 {
+  width: 750px;
+  max-width: none;
+  padding: 0px;
+  display: block;
+ 
+}
+
+  #container {
+    width: 750px;
+    max-width: none;
+  }
+
+  #main-layout {
+    flex-direction: row;
+  }
+
+  sidebar {
+    width: 180px;
+  }
+
+  #content-area {
+    width: auto;
+  }
+
+  #left-float {
+    display: block;
+  }
+
+  #time-frame {
+    margin-left: 50px;
+  }
+
+  img {
+    max-width: none;
+    height: auto;
+    
+
+  }
+  
+  #calendar {
+  width: 180px;
+  height: 200px;
+  border: 17px solid transparent;
+  border-image-source: url('https://i.ibb.co/B2V1n8Nh/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  border-image-width: 17px;
+  border-radius: 9px;
+  font-size: 10px;
+  background: white;
+  color: #7d525b;
+  padding: 0px 0px; 
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+#calendar table {
+  width: 100%;
+  height: 170px;
+  margin-left: 1px;
+  text-align: center;
+  
+}
+}
+
+#statuscafe-username {
+  font-size: 14px;
+  font-family: hearts;
+  color: #b77f90;
+  margin-bottom: 0px;
+  background: #fff;
+  padding-left: 4px;
+  padding-right: 4px;
+  width: fit-content;
+  margin-top: -13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0px;
+  text-decoration: none;
+  border-radius: 7px;
+ 
+}
+#statuscafe-username a {
+  color: #b77f90;
+  text-decoration: none;
+}
+
+#statuscafe-username a:hover {
+  color: #a86578;
+  text-decoration: none;
+}
+
+
+#statuscafe {
+  padding: 6px;
+  color: #848484;
+  font-family: hearts, sans-serif;
+  text-align: left;
+  height: 40px;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+#statuscafe-content {
+  flex: 1;
+  color: #7a5a61;
+  overflow-y: auto;
+  padding-top: 10px;
+  padding-right: 6px;     
+  box-sizing: border-box;
+  padding-right: 0;
+  padding-left: 0;
+  
+}
+
+.content-area-bottom {
+  position: relative;
+  box-sizing: border-box;
+  border: 18px solid transparent;
+  height: 250px;
+  overflow: visible;
+  margin-left: -20px;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 250px;
+  border-image-source: url('https://i.ibb.co/B2V1n8Nh/tumblr-4b6c9c0de67b030673c1e73b3bb9355b-d5e71ae6-1280-3.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  border-image-width: 18px;
+  background-color: #fff;
+  width: 110%;
+  background-clip: padding-box;
+  background-image: url('https://i.pinimg.com/736x/97/9a/38/979a381d2d896fac35adf2dc07a564cd.jpg');
+  background-size: 100px;
+}
+
+
+
+}
+#slideContent p {
+  margin-top:  0px;
+}
+#slideContent img {
+  width: 70px;
+  height: auto;
+  display: block;
+  
+}
+
+.chat-bubble {
+  max-width: 66%;
+  padding: 10px 14px;
+  border-radius: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  word-wrap: break-word;
+  margin-top: 10px;
+}
+
+.chat-bubble.right {
+  background: #e0ced5;
+  background-image: url('https://i.pinimg.com/1200x/45/22/a9/4522a9bb4624ff37e1f00f6b1df1d0d9.jpg');
+  background-size: 100px;
+  color: #7a5a61;
+  border-bottom-right-radius: 2px;
+  text-align: center;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 2px solid white;
+  
+  box-sizing: border-box;
+}
+
+.content-area-bottom {
+  position: relative;
+}
+
+.floating-top-image {
+  position: absolute;
+  top: -4px;
+  left: 295px;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.floating-top-image img {
+  width: 100px;
+  height: auto;
+  display: block;
+}
+
+.content-top-strip {
+  
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  height: 35px;
+  background-image: url('https://i.ibb.co/999jgD46/47e95ac6318e1d895b2fb34b4843763e-3.png');
+  background-repeat: repeat-x;
+  background-position: top center;
+  background-size: auto 100%;
+  margin-bottom: 10px;
+}
+.content-bottom-strip {
+  
+ 
+  z-index: 50;
+  width: 100%;
+  height: 35px;
+  background-image: url('https://i.ibb.co/xtq2vwfb/47e95ac6318e1d895b2fb34b4843763e-2.png');
+  background-repeat: repeat-x;
+  background-position: bottom center;
+  background-size: auto 100%;
+}
+
+
+.extra-box::-webkit-scrollbar {
+  width: 6px;
+  
+}
+
+.extra-box::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.extra-box::-webkit-scrollbar-thumb {
+  background: #f7edf1;
+  color: #f7edf1;
+  border-radius: 999px;
+  border: 1px solid #fff;
+  height: 3px;
+}
+#copyWrap {
+  width: 200px;
+  text-align: center;
+  margin-left: 90px;
+  margin-top: 150px; /* adjusts position above the frame */
+  position: absolute;
+  z-index: 4;
+}
+
+#copyLinkBtn {
+  width: 140px;
+  padding: 6px 10px;
+  border: 1px dashed #BD9DA0;
+  background: rgba(255,255,255,0.85);
+  color: #7d525b;
+  font-size: 14px;
+  font-family: hearts, 'Poppins', sans-serif;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+#copyLinkBtn:hover {
+  background: #ffeef2;
+}
+
+.sidebar-todo {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(122, 90, 97, 0.1);
+  font-family: 'Poppins', sans-serif;
+  color: #7a5a61;
+  box-sizing: border-box;
+}
+
+.todo-title {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+  border-bottom: 2px solid #f9f3f6;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  font-size: 13px;
+}
+
+.todo-list li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+ .horizontal-repeat {
+    width: 100%;
+    height: 20px; 
+    background-image: url('https://i.ibb.co/jZxDT5d0/tumblr-eb8631d5e3bd93b70a7fc9dec684ea9e-2b52ba11-500-1.png');
+    background-repeat: repeat-x;
+    background-position: top center;
+    background-size:20px;
+    
+  }
+  
+
+</style>
+
+
+    </style>
+</head>
+<body>
+   <div class="top-repeat"></div>
+   
+
+
+
+
+
+
+<div id="left-float">
+  <a href="https://lunabelle.neocities.org/home" target="_blank" class="button-image">
+    <img src="https://i.ibb.co/Gvc7x9B6/lunabelle2.gif" alt="">
+  </a>
+
+  <img src="https://i.ibb.co/7JhsDvHP/845a1b88f45093126c643cc449063282.png" alt="Floating Image">
+
+  <textarea id="linkme" readonly onclick="this.select(); document.execCommand('copy');"><a href="https://lunabelle.neocities.org/home" target="_blank"><img src="https://imgur.com/139k6aY" alt="Lunabelle"></a></textarea>
+
+
+  
+
+</div>
+
+<div id="container-border1">
+<div id="container-border2">
+<div id="container-border">
+       <div id="container">
+ 
+<div style="
+  display: flex;
+  justify-content: center;
+  margin: -55px 30px 10px auto;
+">
+  <div style="
+    display: inline-flex;
+    gap: 2px;
+    padding: 2px;
+    border: 7px solid transparent;
+    border-image-source: url('https://i.ibb.co/7JhsDvHP/845a1b88f45093126c643cc449063282.png');
+    border-image-slice: 20;
+    border-image-repeat: round;
+    border-image-width: 7px;
+    border-radius: 12px;
+    background: #fff;
+    box-sizing: border-box;
+  ">
+    <a href="https://lunabelle.neocities.org/home" target="_self"><img src="https://i.ibb.co/9HdJLqqn/tumblr-a311d8d454595d57dd533c1173da7231-0f5b0739-75.webp"  title="Home"></a>
+    <a href="https://lunabelle.atabook.org/" target="_self"><img src="https://i.ibb.co/39Ynh23T/tumblr-35139f999985626b9b2b43d29376d3b8-264a0bb1-75.webp"  title="Guestbook"></a>
+    <a href="https://lunabelle.neocities.org/home" target="_self"><img src="https://i.ibb.co/XxzqGgVs/tumblr-5eb636e760fbf15c34fba2086d0eaeea-1056865c-75.webp"  title="Contact Me"></a>
+
+  </div>
+</div>
+
+
+
+ <header class="hero-header">
+  <div class="lace-frame">
+    <img class="header-pic" src="https://i.pinimg.com/originals/9f/d6/af/9fd6af3d8db365a3e5137d503b5b43d0.gif" alt="Lunabelle Header">
+    <img class="header-logo" src="https://i.ibb.co/hG2tTKL/89cf2659-8c1e-4863-a831-df23b899bc8e-1-1.png" alt="Lunabelle Logo">
+  </div>
+  <div class="subtitle-wrap">
+    <div class="subtitle-marquee">Welcome, lovely visitor, to my little website ♡</div>
+  </div>
+</header>
+
+
+
+    <div id="main-layout">
+    
+        <sidebar>
+           <div class="info-box" style="font-size: 14px;">  
+           <div class="box-title"> Navigation </div>
+            
+                <ul class="nav-links" style="border: 1px solid #f0e6f7;
+            background-color: #fff;
+            padding: 10px;
+            
+            font-size: 14px;
+            color: #8c7075;
+            line-height: 0.8;
+            border-radius: 4px;
+            margin-top:none;">
+               
+                    <li><a href="index.html"><img src="https://i.ibb.co/nqBFQZ3Y/Untitled1148-20230312155149.png" alt=""> Home</a></li>
+                    <li><a href="about.html"><img src="https://i.ibb.co/nqBFQZ3Y/Untitled1148-20230312155149.png" alt=""> About Me</a></li>
+                    <li><a href="diary.html"><img src="https://i.ibb.co/nqBFQZ3Y/Untitled1148-20230312155149.png" alt=""> Diary</a></li>
+                    <li><a href="Links.html"><img src="https://i.ibb.co/nqBFQZ3Y/Untitled1148-20230312155149.png" alt=""><strike> Links</strike></a></li>
+                    
+                    <li><a href="https://lunabelle.atabook.org/"><img src="https://i.ibb.co/nqBFQZ3Y/Untitled1148-20230312155149.png" alt=""> Guestbook</a></li>
+                    <li><a href="https://neocities.org/site/lunabelle"><img src="https://i.ibb.co/nqBFQZ3Y/Untitled1148-20230312155149.png" alt=""> My Profile</a></li>
+                </ul>
+            </div>
+</br>
+
+  <div class="info-box">
+                <div class="box-title"> Updates </div>
+             <div class="scroll-box" style="font-size:12px;">
+                 
+                                      <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>28.06.26</strong></mark> added <a href="/games" target="_self" style="text-decoration: none; color: #b77f90;">gaming page.</a>
+
+  </div> 
+  
+                      <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>27.06.26</strong></mark> added clique & webirings box.</a>
+
+  </div>    
+              <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>22.06.26</strong></mark> added cool sites' buttons.</a>
+
+  </div> 
+               
+                <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>21.06.26</strong></mark> New update on about me.</a>
+
+  </div>
+  
+   <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>18.06.26</strong></mark> made a <a href="https://lunabelle.neocities.org/tarot" target="_self" style="text-decoration: none; color: #b77f90;">Tarot page</a>
+
+
+  </div>
+  
+    <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>14.06.26</strong></mark> added more details in about me.
+  </div>
+  
+  <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>11.06.26</strong></mark> Changed aboue me page.
+  </div>
+  
+  <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>08.06.26</strong></mark> added my link me button.
+  </div>
+  
+  <div class="status-item">
+   <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""> <mark><strong>06.06.26</strong></mark> added new look for my diary.
+  </div>
+  <div class="status-item">
+    <img src="https://i.ibb.co/kgXYWp7N/bow.gif" alt=""><mark><strong>27.05.26</strong></mark> decided to come back from death and checking on my website.
+  </div>
+</div>
+
+            </div>
+            </br>
+            <div class="info-box music-player" style="font-size: 11px; text-align: center; color: #a6858c;">
+  <div class="box-title">Now Playing</div>
+
+  <div class="album-wrap" >
+    <img
+      class="album-art"
+      src="https://i.ibb.co/BKyGNKm3/7b51f0dabc069ce6bbfc0144c7b8ce3a-2.png"
+      alt="Album Art"
+    >
+
+    <input type="range" id="trackBar" value="0" step="1" min="0" max="100" class="overlay-bar">
+
+    <div class="player-controls bottom-controls">
+      <button onclick="document.getElementById('musicPlayer').play()">▶</button>
+      <button onclick="document.getElementById('musicPlayer').pause()">❚❚</button>
+    </div>
+  </div>
+
+  <audio id="musicPlayer" loop>
+    <source src="https://renewed-copper-ew9tkb9a.edgeone.app/videoplayback.mp3" type="audio/mpeg">
+  </audio>
+</div>
+</p>
+   <div id="time-frame">
+  <div id="current-time"></div>
+</div>
+
+
+
+
+           <div id="calendar"></div>
+           
+           
+
+<div style="text-align: center; margin-top: 10px;">
+ 
+</div>
+<div class="info-box" style="font-size: 14px;"> 
+           <div class="box-title"> To do </div>
+  <div class="scroll-box" style="font-size:10px;">
+    
+    <ul class="todo-list">
+    <li><input type="checkbox" id="task1"> <label for="task1">Read Chapter</label></li>
+    <li><input type="checkbox" id="task2"> <label for="task2">Take Notes</label></li>
+  </ul>
+</div></div>
+        </sidebar>
+
+        <div id="content-area">
+            <div class="content-top-strip"></div>
+            
+           
+
+            <p style="text-align: center; zoom:63%;"><img src="https://i.ibb.co/k6KP9m6N/1a54f0fc3fa25542e22bbd3ab90047e2-1.png" alt=""></p>
+ <p data-path-to-node="6,0" style="text-align: center;"><br></p><p data-path-to-node="6,1" style="">I am building this lovely little space where I host my thoughts, custom art, and favorite collections. I feel so incredibly lucky to be part of the indie web revival ໒꒰ྀི ˶&gt; ˕ &lt;˶꒱ྀི১ ! It inspired me to weave together a sanctuary filled with soft aesthetics and retro internet charm. Take a peek around, enjoy your stay, and come back whenever you like to see how everything expands, <i data-path-to-node="6,3" data-index-in-node="100" style="font-size: max(0.875em, 12px);">pixel by pixel.&nbsp;</i><font color="#f3d8e2">♥︎</font><i data-path-to-node="6,3" data-index-in-node="100" style="font-size: max(0.875em, 12px);">&nbsp;</i></p> 
+ <p style="text-align: center;"><font color="#dcb7b7">꒰</font> Best viewed at 1350x940&nbsp;<font color="#e1adad">꒱</font></p> 
+  <p style="text-align: center; "><img src="https://i.ibb.co/vt7scJW/lunabellediv.png" alt=""></p>  
+
+<div style="display: flex; align-items: center; gap: 12px; justify-content: center; ">
+  <img src="https://64.media.tumblr.com/bc69b7c5cef727bc865c5f04d064448e/b330ea751e69c3e8-5f/s100x200/9da038f79d9f55b54a528dc98209c71199dd4db9.gifv" alt="">
+
+ 
+  <div style="
+width: 320px;
+  padding: 0;
+  border: 20px solid transparent;
+  border-image: url('https://i.ibb.co/7JhsDvHP/845a1b88f45093126c643cc449063282.png') 28 round;
+  background: #fff;
+  box-sizing: border-box;
+  text-align: center;
+  color: #7d525b;
+  background-clip: padding-box;
+
+  ">
+    Kind reminder: please don’t copy my code. Feel free to take inspiration, and please credit me if my site helps you ♡
+  </div>
+  
+  
+</div>
+
+</p> 
+</p>
+<div class="content-bottom-strip"></div>
+</p>
+
+
+
+<div class="content-area-bottom" style="margin-bottom:-280px;">
+<div class="floating-top-image">
+  <img src="https://i.ibb.co/SD0XWR2Q/f44aa84e71e046d4d891286011cfd651-2.png" alt="">
+</div>
+
+<div class="extra-box" style="background-image: url('https://i.ibb.co/8gw3nzXn/Mg-Um-Fy-X.png');
+  background-size: 30px;">
+
+  
+<br><p style="text-align: center; "><a href="https://mewchara.neocities.org/clique/doll" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://mewchara.neocities.org/clique/doll/dollpink2.png" alt=""></a></p><p style="text-align: center;"><a href="https://angel.valentinely.cc/" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://i.ibb.co/jZyZHdM/tiny-111.png" alt=""></a></p>
+
+
+<p style="text-align: center; "><a href="https://sanrioness.neocities.org/" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://i.ibb.co/WNXJD5S9/code1-1.png" alt=""></a></p>
+<p style="text-align: center;"><a href="https://plasma.nekoweb.org/index.html" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://i.ibb.co/DfWdLKQZ/plasma3.png" alt=""></a></p>
+<p style="text-align: center;"><a href="https://boba.aquarel.nu" style="background-color: white; font-size: 12.8px;"><img src="https://i.ibb.co/gbVZ0YFn/pink-1.gif" style="image-rendering: pixelated;" title="Bubblelicious // Lychee tea"></a></p>
+<p style="text-align: center;"><a href="https://nanacore.net/cliques/sanrio" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://nanacore.net/imgs/me/melody.png" alt=""></a></p>
+
+
+<p style="text-align: center;  "><a href="https://cliques.gensoukai.net/dye/" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://cliques.gensoukai.net/dye/longpink.gif" alt=""></a></p>
+  
+  
+   <div style="display: flex; justify-content: center; align-items: center; gap: 8px;">
+  <a href="https://hotlinewebring.club/lunabelle1/previous" style="background-color: white; font-size: 12.8px;">
+    <img src="https://i.ibb.co/R4tdgWWv/arrow-ribbonpink-3.png" alt="">
+  </a>
+
+  <a href="https://hotlinewebring.club/" target="_self"><img src="https://i.ibb.co/3myGMqmr/hotlinklunabelle.png" alt="" style="font-size: 12.8px; zoom: 80%;">
+
+  <a href="https://hotlinewebring.club/lunabelle1/next" style="background-color: white; font-size: 12.8px;">
+    <img src="https://i.ibb.co/V0f6KWDV/arrow-ribbonpink-4.png" alt="">
+  </a>
+</div>
+
+<p style="text-align: center;margin-left:-16px; "><a href="https://cliques.gensoukai.net/dye/" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://cliques.gensoukai.net/dye/bannerpink.gif" alt=""></a></p>
+      
+
+
+       <p style="text-align: center; margin-left:-16px;"><a href="https://fan.sanguineroyal.com/cli/barbieland/#about" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://i.ibb.co/235WmFgT/80x50-aelyn.gif" alt=""></a></p>
+       
+       <p style="text-align: center;margin-left:-21px; "><a href="https://deathbusters.org/romantic/" target="_self"><img xmlns="http://www.w3.org/1999/xhtml" src="https://i.ibb.co/G4wr0m6R/romantic05.gif" style="font-size: 12.8px;" alt=""></a></p>
+       
+       <p style="text-align: center;margin-left:-16px;"><a href="https://star.aquarel.nu" style="background-color: white; font-size: 12.8px;"><img src="https://i.ibb.co/Jjq3hfZH/80x15-1.gif" style="image-rendering: pixelated;" title="Stardaze // STARNAME"></a></p><p style="text-align: center;"></p>
+       
+        <!--resize widget by changing the zoom percentage here-->
+        <div id="IDOLRING_WIDGET" style="zoom: 50%">
+            <link rel="stylesheet" href="https://idolring.nekoweb.org/idolring.css" />
+            <script src="https://idolring.nekoweb.org/scripts/wedding-small.js"></script>
+            <script>
+                <!--replace YOUR_URL_HERE with the link to your idol's image-->
+                document.getElementById("oshi").style.backgroundImage = "url('https://www.hindustantimes.com/ht-img/img/2023/03/30/1600x900/oshi_no_ko_2023_debut_feature_1680143947530_1680143955672_1680143955672.webp')";
+            </script>
+        </div>             </br>
+ <p style="text-align: center; "><a href="https://web.archive.org/web/20080619035056/http://princessportal.com/the-princess-code/"><img src="https://web.archive.org/web/20080619035056im_/http://img.photobucket.com/albums/v106/kitari/pcbanner.gif" alt="The Princess Code" style="zoom: 70%;margin-left:-17px;"></a></p>
+
+<p style="text-align: center; "><div class="sanringo" style="zoom:34%; margin-left:20px;">
+ <a class="title" href="https://luckyatoll.nekoweb.org/sanringo.html">Sanrio Webring</a>
+ <br>
+ <a class="prev" href="https://luckyatoll.nekoweb.org/sanringo.html?action=previous"><img src="https://luckyatoll.nekoweb.org/images/pinkarrow.png"></a>
+ <img class="character" src="https://www.sanrio.co.jp/wp-content/uploads/2022/06/list-mymelody.png">
+ <a class="next" href="https://luckyatoll.nekoweb.org/sanringo.html?action=next"><img src="https://luckyatoll.nekoweb.org/images/pinkarrow.png"></a>
+ <br>
+ <a class="info"style="font-size:40px;" href="https://luckyatoll.nekoweb.org/sanringo.html">what's this?</a>
+</div></p>
+
+</div> 
+
+
+<div class="chat-row right">
+    <div class="chat-bubble right" style="">
+<div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div><script src="https://status.cafe/current-status.js?name=lunabelle" defer></script>
+</div>
+</div>
+<div id="sliderBox" style="
+  width: 280px;
+  max-height: 100px;
+  margin-top: 10px;
+  background: #fff;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border: 20px solid transparent;
+  border-image-source: url('https://i.ibb.co/7JhsDvHP/845a1b88f45093126c643cc449063282.png');
+  border-image-slice: 33;
+  border-image-repeat: round;
+  background-clip: padding-box;
+  box-sizing: border-box;
+  font-family: hearts, Poppins, sans-serif;
+  color: #7d525b;
+  padding-top: 13px;
+  border-radius: 10px;
+  
+">
+  <div style="display:flex; justify-content: space-between; align-items:center; margin-bottom:8px;">
+    <div class="floating-top-image">
+  <img src="https://i.ibb.co/q39Hm2N1/RN2Xn-F5.gif" style="width:40px; margin-top:62px; margin-left:-30px;"alt="">
+</div>
+    <div id="slideTitle" style="font-size:12px; margin-top:-76px; font-weight:bold;">Slide 1</div>
+
+  </div>
+
+<div id="slideContent" style="
+  height: 190px;
+  font-size: 12px;
+  line-height: 1.2;
+  text-align: center;
+  margin-top: -26px;
+  background-clip: padding-box;
+  overflow-x: hidden;
+  overflow-y:hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 4px;
+">
+
+
+    <div style="display:flex; flex-direction:column; align-items:center; gap:4px; width:100%;">
+    <div style="display:flex; justify-content:center; align-items:center; gap:3px; flex-wrap:nowrap;">
+      <a href="https://foxyy.neocities.org/" target="_blank">
+        <img src="https://i.postimg.cc/fyXg5d5C/button1.gif" alt="button 1">
+      </a>
+      <a href="https://philia995.neocities.org/" target="_blank">
+        <img src="https://file.garden/ZxGm4CZD_A4ytfMc/philia995button.gif" alt="button 2">
+      </a>
+      <a href="https://kkul.store/" target="_blank">
+        <img src="https://i.ibb.co/1t8kBR4h/kkulbutton.gif" alt="button 3">
+      </a>
+    </div>
+
+    <div style="display:flex; justify-content:center; align-items:center; gap:3px; flex-wrap:nowrap; margin-top:2px;">
+      <a href="https://hifumeme.neocities.org/" target="_blank">
+        <img src="https://i.ibb.co/Z3fpJCH/hifumi.png" alt="button 4">
+      </a>
+      <a href="https://zhongvie.neocities.org/" target="_blank">
+        <img src="https://file.garden/Zq0xOX6Iv3i3b1te/Neocities/sylvieButton.gif" alt="button 5">
+      </a>
+      <a href="https://enmitized.neocities.org/" target="_blank">
+        <img src="https://file.garden/agJFzJkh3SXB2_1R/towa-button.png" alt="button 6">
+      </a>
+    </div>
+    
+     <div style="display:flex; justify-content:center; align-items:center; gap:3px; flex-wrap:nowrap; margin-top:2px;">
+      <a href="https://mushyooms.nekoweb.org/" target="_blank">
+        <img src="https://file.garden/adxXThdfCBC6CmiY/mushyoomslink" alt="button 4">
+      </a>
+      <a href="https://arriana.nekoweb.org/" target="_blank">
+        <img src="https://arriana.nekoweb.org/images/button2.gif" alt="button 5">
+      </a>
+       <a href="https://zampyre.nekoweb.org" target="_blank">
+        <img src="https://file.garden/aZsEDEgnnQysAYTC/zampyrebutton.gif" alt="button 6">
+      </a>
+   </div>
+   
+    <div style="display:flex; justify-content:center; align-items:center; gap:3px; flex-wrap:nowrap; margin-top:2px;">
+      <a href="https://smallcarnivore.neocities.org/" target="_blank">
+        <img src="https://smallcarnivore.neocities.org/websitebutton.png" alt="button 7">
+      </a>
+      <a href="https://www.itinerae.org/" target="_blank">
+        <img src="https://64.media.tumblr.com/19285b0e8bbb935ed13a07e755457f86/96cea03d8a16b49e-b1/s100x200/325f6de2faac3dfc02681546a291fb4312961934.pnj" alt="button 8">
+      </a>
+       <a href="https://dumby.neocities.org/" target="_blank">
+        <img src="https://dumby.neocities.org/images/full%20button.gif" alt="button 9">
+      </a>
+   </div>
+   
+   <div style="display:flex; justify-content:center; align-items:center; gap:3px; flex-wrap:nowrap; margin-top:2px;">
+      <a href="https://meowpricot.art" target="_blank">
+        <img src="https://meowpricot.art/cats/img/meowpricot_button.gif" alt="button 10">
+      </a>
+            <a href="https://dreamofstarcity.nekoweb.org" target="_blank">
+        <img src="https://files.catbox.moe/zmh1ur.png" alt="button 11">
+      </a>
+      
+           <a href="https://ribbondoll.neocities.org/" target="_blank">
+        <img src="https://i.ibb.co/0pK1h5fP/DONOTHOTLINK.gif" alt="button 12">
+      </a>
+   </div>
+   
+   <div style="display:flex; justify-content:center; align-items:center; gap:3px; flex-wrap:nowrap; margin-top:2px;">
+      <a href="https://hisahito.neocities.org/" target="_blank">
+        <img src="https://hisahito.neocities.org/stuff/sitebuttonthing.PNG" alt="button 13">
+      </a>
+            <a href="https://angelovin.neocities.org/" target="_blank">
+        <img src="https://angelovin.neocities.org/img/angel.gif" alt="button 14">
+      </a>
+      
+           <a href="https://haunting.rip/" target="_blank">
+        <img src="https://haunting.rip/sitebuttons/haunting.webp" alt="button 12">
+      </a>
+   </div>
+   
+  </div>
+  </div>
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+  
+   
+    
+ 
+</div>
+
+
+
+ 
+</div>
+
+
+
+
+
+
+
+
+ 
+ <div class="subtitle-wrap">
+    <footer>
+        <p>© 2025 Lunabelle •  <!-- FC2 Counter  Starts here -->
+  <script language="javascript" type="text/javascript" src="//counter1.fc2.com/counter.php?id=41023786&main=1"></script>
+  <noscript><img src="//counter1.fc2.com/counter_img.php?id=41023786&main=1" /></noscript>
+  <!-- FC2 Counter  Ends here --></p> 
+    </footer>
+    </div>
+    </div>
+    </div>
+    </div>
+    
+    
+<div class="snowflakes">
+  <div class="snowflake">
+   <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+  <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+  <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+  <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+  <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+  <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+    <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+    <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+     <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+    <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+    <img src="/images/lunaberry.gif"/>
+  </div>
+  <div class="snowflake">
+    <img src="/images/lunaberry.gif"/>
+  </div>
+</div>
+<style>
+
+.snowflake {
+  color: #27cff5;
+  font-size: 2em;
+  font-family: Arial, sans-serif;
+  text-shadow: 0 0 0px rgba(0,0,0,0.7);
+}
+
+@-webkit-keyframes snowflakes-fall{0%{top:-10%}100%{top:100%}}@-webkit-keyframes snowflakes-shake{0%,100%{-webkit-transform:translateX(0);transform:translateX(0)}50%{-webkit-transform:translateX(80px);transform:translateX(80px)}}@keyframes snowflakes-fall{0%{top:-10%}100%{top:100%}}@keyframes snowflakes-shake{0%,100%{transform:translateX(0)}50%{transform:translateX(80px)}}.snowflake{position:fixed;top:-10%;z-index:9999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;cursor:default;-webkit-animation-name:snowflakes-fall,snowflakes-shake;-webkit-animation-duration:10s,3s;-webkit-animation-timing-function:linear,ease-in-out;-webkit-animation-iteration-count:infinite,infinite;-webkit-animation-play-state:running,running;animation-name:snowflakes-fall,snowflakes-shake;animation-duration:10s,3s;animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite,infinite;animation-play-state:running,running}.snowflake:nth-of-type(0){left:1%;-webkit-animation-delay:0s,0s;animation-delay:0s,0s}.snowflake:nth-of-type(1){left:10%;-webkit-animation-delay:1s,1s;animation-delay:1s,1s}.snowflake:nth-of-type(2){left:20%;-webkit-animation-delay:6s,.5s;animation-delay:6s,.5s}.snowflake:nth-of-type(3){left:30%;-webkit-animation-delay:4s,2s;animation-delay:4s,2s}.snowflake:nth-of-type(4){left:40%;-webkit-animation-delay:2s,2s;animation-delay:2s,2s}.snowflake:nth-of-type(5){left:50%;-webkit-animation-delay:8s,3s;animation-delay:8s,3s}.snowflake:nth-of-type(6){left:60%;-webkit-animation-delay:6s,2s;animation-delay:6s,2s}.snowflake:nth-of-type(7){left:70%;-webkit-animation-delay:2.5s,1s;animation-delay:2.5s,1s}.snowflake:nth-of-type(8){left:80%;-webkit-animation-delay:1s,0s;animation-delay:1s,0s}.snowflake:nth-of-type(9){left:90%;-webkit-animation-delay:3s,1.5s;animation-delay:3s,1.5s}.snowflake:nth-of-type(10){left:25%;-webkit-animation-delay:2s,0s;animation-delay:2s,0s}.snowflake:nth-of-type(11){left:65%;-webkit-animation-delay:4s,2.5s;animation-delay:4s,2.5s}
+</div>
+
+  </style>
+  <script>
+  function renderCalendar() {
+    const calendarDiv = document.getElementById('calendar');
+    if (!calendarDiv) return; 
+
+    const date = new Date();
+    const year = date.getFullYear();
+    const month = date.getMonth();
+
+    const monthNames = [
+      "January", "February", "March", "April", "May", "June", 
+      "July", "August", "September", "October", "November", "December"
+    ];
+    const weekDays = ["S", "M", "T", "W", "T", "F", "S"];
+
+    const firstDay = new Date(year, month, 1).getDay();
+    const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+    let html = `<table><thead><tr><th colspan="7">${monthNames[month]} ${year}</th></tr><tr>`;
+    weekDays.forEach(day => { html += `<th>${day}</th>`; });
+    html += `</tr></thead><tbody><tr>`;
+
+    for (let i = 0; i < firstDay; i++) {
+      html += `<td></td>`;
+    }
+
+    for (let day = 1; day <= daysInMonth; day++) {
+      const today = new Date();
+      const isToday = (day === today.getDate() && month === today.getMonth() && year === today.getFullYear());
+      html += isToday ? `<td class="today">${day}</td>` : `<td>${day}</td>`;
+
+      if ((day + firstDay) % 7 === 0 && day !== daysInMonth) {
+        html += `</tr><tr>`;
+      }
+    }
+
+    const remaining = (7 - ((daysInMonth + firstDay) % 7)) % 7;
+    for (let i = 0; i < remaining; i++) {
+      html += `<td></td>`;
+    }
+
+    html += `</tr></tbody></table>`;
+
+    calendarDiv.innerHTML = html;
+  }
+
+  document.addEventListener('DOMContentLoaded', renderCalendar);
+</script>
+<script>
+function updateTime() {
+  const timeDiv = document.getElementById('current-time');
+  const now = new Date();
+
+  let hours = now.getHours();
+  const minutes = now.getMinutes();
+
+  const ampm = hours >= 12 ? 'PM' : 'AM';
+  hours = hours % 12;
+  if (hours === 0) hours = 12;
+
+  const minutesStr = minutes < 10 ? '0' + minutes : minutes;
+
+  timeDiv.textContent = `${hours} : ${minutesStr} ${ampm}`;
+}
+
+// Update immediately and every minute
+updateTime();
+setInterval(updateTime, 60000);
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const musicPlayer = document.getElementById('musicPlayer');
+  const trackBar = document.getElementById('trackBar');
+
+  musicPlayer.addEventListener('loadedmetadata', () => {
+    trackBar.max = musicPlayer.duration;
+  });
+
+  musicPlayer.addEventListener('timeupdate', () => {
+    trackBar.value = musicPlayer.currentTime;
+  });
+
+  trackBar.addEventListener('input', () => {
+    musicPlayer.currentTime = trackBar.value;
+  });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
