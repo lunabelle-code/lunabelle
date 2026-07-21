@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://i.ibb.co/8LySpxwG/1f03d20a7295be6a4a8c4fd649d26cb4-2.png" rel="icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⋆. 𐙚˚࿔ L u n a b e l l e  𝜗𝜚˚⋆</title>
+    <style>
+      html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+      }
+
+      body {
+        background: url('https://i.ibb.co/gLMQbjVz/42bbb4bfe0f05a60f6bec43ec8bf7ed8-1.png') no-repeat center center;
+        background-size: cover;
+        position: relative;
+      }
+
+      .draggablePic {
+        position: absolute;
+        cursor: grab;
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+
+      .draggablePic:active {
+        cursor: grabbing;
+      }
+
+      #draggablePic1 {
+        width: 360px;
+        top: 120px;
+        left: 700px;
+      }
+
+      #draggablePic2 {
+        width: 200px;
+        top: 80px;
+        left: 370px;
+      }
+
+      #pic3Wrapper {
+        position: absolute;
+        width: 80px;
+        height: 80px;
+        top: 130px;
+        left: 470px;
+        cursor: grab;
+        user-select: none;
+      }
+
+      #pic3Wrapper:active {
+        cursor: grabbing;
+      }
+
+      #draggablePic3 {
+        position: absolute;
+        width: 80px;
+        top: 0;
+        left: 0;
+      }
+
+      #draggablePic4 {
+        width: 210px;
+        top: 260px;
+        left: 199px;
+      }
+
+      #draggablePic5 {
+        width: 70px;
+        top: 133px;
+        left: 400px;
+      }
+
+      #draggablePic6 {
+        width: 100px;
+        top: 177px;
+        left: 430px;
+      }
+
+      #draggablePic7 {
+        width: 160px;
+        top: 100px;
+        left: 600px;
+      }
+
+      .top-repeat {
+        width: 100%;
+        height: 40px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 9999;
+        background: url(https://i.ibb.co/bjW6Rmbs/47e95ac6318e1d895b2fb34b4843763e-3-1.png) repeat left top;
+        pointer-events: none;
+      }
+
+      .menu {
+        display: none;
+        position: absolute;
+        left: 10px;
+        top: 60px;
+        background: rgba(255, 255, 255, 0.92);
+        border-radius: 8px;
+        padding: 6px 6px;
+        font-family: Poppins, sans-serif;
+        font-size: 14px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        z-index: 10;
+        min-width: 40px;
+      }
+
+      .menu button {
+        display: block;
+        width: 100%;
+        border: none;
+        background: transparent;
+        color: #333;
+        text-align: left;
+        padding: 1px 0;
+        font-family: inherit;
+        font-size: inherit;
+        cursor: pointer;
+      }
+
+      .menu button:hover {
+        color: #5C6AC4;
+      }
+
+      #aboutBox {
+        display: none;
+        position: absolute;
+        left: 90px;
+        top: 70px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 12px;
+        padding: 10px 12px;
+        font-family: Poppins, sans-serif;
+        font-size: 13px;
+        color: #333;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        z-index: 11;
+        width: 160px;
+      }
+    </style>
+  </head>
+  <body>
+     <div class="top-repeat"></div>
+    <img id="draggablePic1" class="draggablePic" src="https://i.ibb.co/JRLgLvwf/bda081ed2ca07b3dd348dd5b87f8ada0-uuid-4e9325a1-4910-4c4e-8cd1-3672abdaaabb-1.png" alt="Draggable Image 1">
+    <img id="draggablePic2" class="draggablePic" src="https://i.ibb.co/0p23DvMy/38b3aea11fae0bef41976d5f4c84420d-uuid-34287a64-13ad-4757-bc15-462ee47e3728-1.png" alt="Draggable Image 2">
+    <img id="draggablePic4" class="draggablePic" src="https://i.ibb.co/k6mcL1rF/a3d1055f67e36aa9e7a964c6a7d2abca-uuid-bfdb2a02-5e23-423b-a26d-ec7457cfa498.png" alt="Draggable Image 4">
+    <img id="draggablePic5" class="draggablePic" src="https://i.ibb.co/4RV43R2Q/tumblr-2f9eae79cafd5d63814fcae354c0bd37-70d7da7f-1280-uuid-d6c4ea1f-32a6-43db-a60a-2067a650424e.png" alt="Draggable Image 5">
+    <img id="draggablePic6" class="draggablePic" src="https://i.ibb.co/x8Sfb9fB/1fe512bee41ca7e922df94674de3358c-uuid-e6dd32c4-7110-4d57-b613-c4de760c3207.png" alt="Draggable Image 6">
+    <img id="draggablePic7" class="draggablePic" src="https://i.ibb.co/m5T6zDXd/9cd44818eec4aba6e0293616ce9a781a-uuid-b507054a-6a06-46d6-bb25-ab324ca5ca4a.png" alt="Draggable Image 7">
+
+    <div id="pic3Wrapper">
+      <img id="draggablePic3" src="https://i.ibb.co/fGxvh6t7/9b8d08880e67969077e052c535797785-uuid-391c6349-89e6-4d19-b42e-d5315428b8e4.png" alt="Draggable Image 3">
+      <div class="menu" id="menu3">
+        <button id="aboutBtn" type="button">about</button>
+      </div>
+      <div id="aboutBox">This is a small info box. You can put your about text here.</div>
+    </div>
+
+    <script>
+      function makeDraggable(el) {
+        let isDragging = false;
+        let offsetX = 0;
+        let offsetY = 0;
+
+        el.addEventListener('mousedown', (e) => {
+          isDragging = true;
+          offsetX = e.clientX - el.offsetLeft;
+          offsetY = e.clientY - el.offsetTop;
+        });
+
+        document.addEventListener('mousemove', (e) => {
+          if (!isDragging) return;
+          el.style.left = `${e.clientX - offsetX}px`;
+          el.style.top = `${e.clientY - offsetY}px`;
+        });
+
+        document.addEventListener('mouseup', () => {
+          isDragging = false;
+        });
+      }
+
+      const pic3Wrapper = document.getElementById('pic3Wrapper');
+      const menu3 = document.getElementById('menu3');
+      const aboutBox = document.getElementById('aboutBox');
+
+      makeDraggable(document.getElementById('draggablePic1'));
+      makeDraggable(document.getElementById('draggablePic2'));
+      makeDraggable(document.getElementById('draggablePic4'));
+      makeDraggable(document.getElementById('draggablePic5'));
+      makeDraggable(document.getElementById('draggablePic6'));
+      makeDraggable(document.getElementById('draggablePic7'));
+      makeDraggable(pic3Wrapper);
+
+      pic3Wrapper.addEventListener('mouseenter', () => {
+        menu3.style.display = 'block';
+      });
+
+      document.getElementById('aboutBtn').addEventListener('click', () => {
+        aboutBox.style.display = 'block';
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!pic3Wrapper.contains(e.target)) {
+          menu3.style.display = 'none';
+          aboutBox.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
